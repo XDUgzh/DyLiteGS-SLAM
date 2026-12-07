@@ -1,0 +1,11 @@
+numpy>=1.23
+scipy>=1.10
+torch>=2.1
+pyyaml>=6.0
+pillow>=9.0
+opencv-python-headless>=4.8
+pytest>=7
+# Optional perception & perceptual metrics:
+# torchvision>=0.16   # Mask R-CNN v2 & RAFT-Small self-contained backends
+# lpips>=0.1.4        # LPIPS rendering metric
+# GroundingDINO, SAM 2.1, and DINOv2 follow their official upstream repositories

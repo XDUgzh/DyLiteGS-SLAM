@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Compiled native extensions (built locally per CUDA/Python toolchain)
+*.so
+*.pyd
+*.dll
+*.dylib
+
+# Weights: keep only the 5 lightweight official checkpoints tracked under checkpoints/
+checkpoints/*
+!checkpoints/README.md
+!checkpoints/object_evidence.pt
+!checkpoints/tile_cfc.pt
+!checkpoints/tile_gru.pt
+!checkpoints/tile_grud.pt
+!checkpoints/tile_mlp.pt
+*.pt
+!checkpoints/object_evidence.pt
+!checkpoints/tile_cfc.pt
+!checkpoints/tile_gru.pt
+!checkpoints/tile_grud.pt
+!checkpoints/tile_mlp.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Data and run artifacts
+data/
+datasets/
+outputs/
+logs/
+tmp/
+*.npz
+*.ply
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

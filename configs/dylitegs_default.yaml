@@ -1,0 +1,28 @@
+# DyLiteGS-SLAM default configuration (values from the paper, Sec. 3).
+evidence_ckpt: "checkpoints/object_evidence.pt"   # ObjectEvidenceNet (1459 params)
+controller_ckpt: "checkpoints/tile_cfc.pt"        # CfCController (17511 params)
+device: cuda
+seed: 0
+
+controller:
+  kind: cfc              # cfc | gru | grud | mlp | forced_full | residual_ranking | hysteresis_rule | random
+  costs: [0.0, 0.56, 1.0]
+  lambda_q: 0.20
+  class_weights: [0.47, 1.71, 3.33]
+
+budget:
+  target: 0.206          # B (selected on DyTile-Syn validation)
+  ema: 0.9
+  step: 0.05
+  lambda_max: 8.0
+
+perception:
+  gdino_box_threshold: 0.35
+  gdino_text_threshold: 0.25
+  prompts: [person, chair, bag, box, monitor, bottle, movable object, balloon, ball]
+  detection_interval: 5
+  raft_iters: 12
+
+local_opt:
+  tile_size_m: 0.08
+  steps: 4
